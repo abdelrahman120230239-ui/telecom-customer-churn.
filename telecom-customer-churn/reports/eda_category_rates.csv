@@ -1,0 +1,14 @@
+level,rows,churners,rate,feature
+Month-to-month,2308,984,0.42634315424610053,Contract
+One year,900,104,0.11555555555555555,Contract
+Two year,1017,33,0.032448377581120944,Contract
+DSL,1432,271,0.1892458100558659,InternetService
+Fiber optic,1868,786,0.4207708779443255,InternetService
+No,925,64,0.06918918918918919,InternetService
+Bank transfer (automatic),944,149,0.15783898305084745,PaymentMethod
+Credit card (automatic),906,140,0.1545253863134658,PaymentMethod
+Electronic check,1419,651,0.4587737843551797,PaymentMethod
+Mailed check,956,181,0.1893305439330544,PaymentMethod
+No,2065,875,0.423728813559322,TechSupport
+No internet service,925,64,0.06918918918918919,TechSupport
+Yes,1235,182,0.14736842105263157,TechSupport

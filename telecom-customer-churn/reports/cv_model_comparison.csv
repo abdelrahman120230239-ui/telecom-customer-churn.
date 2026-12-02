@@ -1,0 +1,5 @@
+model,cv_average_precision,cv_ap_std,cv_roc_auc,cv_brier,best_params
+Gradient Boosting,0.6736160804680908,0.011737632720602102,0.8456816491907656,0.13449024230726145,"{""model__learning_rate"": 0.03, ""model__max_depth"": 3, ""model__n_estimators"": 200}"
+Logistic Regression,0.6714554644062771,0.014750551737565565,0.8466691060575702,0.13407607385942172,"{""model__C"": 0.03, ""model__class_weight"": null}"
+Random Forest,0.6707967317360717,0.012537488022214605,0.8461614170321393,0.1598159912660804,"{""model__class_weight"": ""balanced"", ""model__max_depth"": null, ""model__min_samples_leaf"": 20}"
+Dummy Classifier,0.26532544378698225,0.00047337278106509564,0.5,0.19492797871222997,{}

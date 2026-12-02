@@ -1,0 +1,32 @@
+{
+  "winner": "Gradient Boosting",
+  "threshold": 0.39,
+  "seed": 42,
+  "source_url": "https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/1fd6fd70906479be1712e64cfc0ea89f58466629/data/Telco-Customer-Churn.csv",
+  "source_sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+  "partitions": {
+    "fit": {
+      "rows": 4225,
+      "churners": 1121
+    },
+    "calibration": {
+      "rows": 704,
+      "churners": 187
+    },
+    "policy": {
+      "rows": 705,
+      "churners": 187
+    },
+    "test": {
+      "rows": 1409,
+      "churners": 374
+    }
+  },
+  "versions": {
+    "python": "3.12.14",
+    "scikit-learn": "1.8.0",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "joblib": "1.5.3"
+  }
+}
